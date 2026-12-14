@@ -8,6 +8,10 @@ build/
 .pytest_cache/
 .ruff_cache/
 
+# Private scratch notebooks (polished ones go in examples/)
+notebooks/
+.ipynb_checkpoints/
+
 # OS / editors
 .DS_Store
 .vscode/
