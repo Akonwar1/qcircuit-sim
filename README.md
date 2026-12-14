@@ -1,5 +1,7 @@
 # qcircuit-sim
 
+[![CI](https://github.com/Akonwar1/qcircuit-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/Akonwar1/qcircuit-sim/actions/workflows/ci.yml)
+
 A quantum circuit simulator and optimizing compiler, built from scratch in Python.
 
 **Status:** early development.
