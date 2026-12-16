@@ -20,6 +20,5 @@ notebooks/
 # Private working files for Claude (kept local by choice, see docs/ARCHIVE.md D4)
 CLAUDE.md
 CLAUDE.local.md
-docs/CONTEXT.md
-docs/ARCHIVE.md
+docs/
 .claude/
